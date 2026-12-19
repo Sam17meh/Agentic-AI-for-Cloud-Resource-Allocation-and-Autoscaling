@@ -109,7 +109,7 @@ Features not listed as implemented—such as public-cloud account provisioning, 
 
 ### High-level architecture
 
-The following diagram describes the **live mode** (`run_live.py`). The `run_all.py` simulation mode is intentionally not shown as if it had the same replica-management behavior.
+The following diagrams describes the **live mode** (`run_live.py`). The `run_all.py` simulation mode is intentionally not shown as if it had the same replica-management behavior.
 
 ```mermaid
 flowchart LR
